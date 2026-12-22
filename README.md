@@ -24,6 +24,8 @@
 name:        Sai Pranav Appecharla Venkata
 school:      UMass Amherst — B.S. Computer Science
 focus:       [ Artificial Intelligence, Cloud Computing ]
+graduating:  December 2029
+now:         YuvaIntern Cloud Computing Winter Intern (Dec 2026 – Jan 2027)
 seeking:     Summer 2027 SWE / AI internships — Boston • NYC • Northeast
 ```
 
@@ -35,11 +37,11 @@ seeking:     Summer 2027 SWE / AI internships — Boston • NYC • Northeast
 
 **languages**
 
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark&perline=8" />
 
 **tools & platforms**
 
-<img src="https://skillicons.dev/icons?i=aws,linux,git,github,vscode&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,aws,linux,vscode&theme=dark&perline=8" />
 
 </div>
 
@@ -52,6 +54,9 @@ seeking:     Summer 2027 SWE / AI internships — Boston • NYC • Northeast
 <img src="https://img.shields.io/badge/Anthropic_Academy-9_courses-D97757?style=for-the-badge&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Google-Cybersecurity_Professional-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/IIT_Jammu-Python_%26_AI-38bdf8?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Goldman_Sachs-Operations_Job_Simulation_(Forage)-7399C6?style=for-the-badge&labelColor=0D1117" />
+
+**in progress (exams Jan 2027):** `AWS Certified Cloud Practitioner` · `AWS Certified AI Practitioner` · `GitHub Foundations`
 
 </div>
 
@@ -59,12 +64,21 @@ seeking:     Summer 2027 SWE / AI internships — Boston • NYC • Northeast
 
 <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" />
 
-## 🛠️ &nbsp;`~/building`
+## 🛠️ &nbsp;`~/projects`
 
-**C.A.L.I.G.O.** — *in progress*
-A personal assistant agent. Cognitive Architecture for Logic, Inference & Generative Optimization. Testing how far context, tools, and memory carry an agent before it needs a human in the loop.
+**[Gapcast](https://gapcast-site.vercel.app)** — *live*
+Forecasts each stock's Monday opening gap from weekend prices of tokenized stocks. An automated Python pipeline on scheduled GitHub Actions collects prices every 30 minutes; a backtest on 29 weekends shows 22% lower error than a no-change baseline. Live forecast page, data API and waitlist on Vercel.
+`Python` `GitHub Actions` `JavaScript` `Vercel`
 
-**First preprint** — *upcoming*
+**[CourseFlow](https://github.com/pranavappecharla/courseflow)**
+A four-year degree planner for the UMass Amherst B.S. in Computer Science.
+`HTML` `CSS` `JavaScript`
+
+**[Cloud Storage & Hosting](https://pranavappecharla.github.io/yuvaintern-week2-site/)** — *YuvaIntern, Week 2*
+A one-page static site hosted for free on GitHub Pages, explaining object storage vs. block storage.
+`HTML` `CSS` `GitHub Pages`
+
+**First preprint** — *in progress*
 A survey of why current methods for catching AI citation errors work on benchmarks and break on real documents.
 
 <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" />
