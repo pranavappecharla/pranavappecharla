@@ -56,7 +56,9 @@ seeking:     Summer 2027 SWE / AI internships — Boston • NYC • Northeast
 <img src="https://img.shields.io/badge/IIT_Jammu-Python_%26_AI-38bdf8?style=for-the-badge&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/Goldman_Sachs-Operations_Job_Simulation_(Forage)-7399C6?style=for-the-badge&labelColor=0D1117" />
 
-**in progress (exams Jan 2027):** `AWS Certified Cloud Practitioner` · `AWS Certified AI Practitioner` · `GitHub Foundations`
+<img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/AWS-Certified_AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/GitHub-Foundations-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
 
 </div>
 
