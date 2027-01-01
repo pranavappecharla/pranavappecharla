@@ -318,7 +318,7 @@ async function portrait() {
   const area = { left: Math.round(crop.x * width), top: Math.round(crop.y * height), width: side, height: side };
   // Local contrast keeps the eyes, nose and mouth readable at this size.
   const tile = Math.max(3, Math.round(width / 5));
-  const evened = await sharp(upright).clahe({ width: tile, height: tile, maxSlope: 3 }).blur(side / GRID / 3).sharpen({ sigma: Math.min(10, side / GRID), m1: 2.2, m2: 2.2, x1: 2, y2: 60, y3: 60 }).png().toBuffer();
+  const evened = await sharp(upright).clahe({ width: tile, height: tile, maxSlope: 2 }).blur(side / GRID / 3).sharpen({ sigma: Math.min(10, side / GRID), m1: 3.2, m2: 3.2, x1: 2, y2: 60, y3: 60 }).png().toBuffer();
   let cut = evened;
   if (outline?.length) {
     const points = outline.map(([x, y]) => `${x * width},${y * height}`).join(' ');
