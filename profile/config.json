@@ -1,0 +1,102 @@
+{
+  "username": "pranavappecharla",
+  "name": "PRANAV",
+  "fullName": "Pranav Appecharla",
+  "role": "Computer science and AI student at UMass Amherst",
+  "location": "Amherst, Massachusetts, USA",
+  "loopSeconds": 12,
+  "contributionsSince": "2027-01-01",
+  "photo": {
+    "file": "photo.jpg",
+    "crop": { "x": 0.1, "y": 0.02, "size": 0.83 },
+    "outline": [
+      [0.136, 0.513], [0.145, 0.42], [0.164, 0.325], [0.198, 0.231], [0.258, 0.153], [0.336, 0.091], [0.43, 0.055],
+      [0.523, 0.044], [0.633, 0.059], [0.727, 0.106], [0.805, 0.177], [0.852, 0.247], [0.875, 0.333], [0.867, 0.45],
+      [0.848, 0.544], [0.813, 0.638], [0.758, 0.7], [0.711, 0.734], [0.695, 0.75], [0.723, 0.794], [0.727, 0.841],
+      [0.714, 0.927], [0.836, 1], [0, 1], [0, 0.56], [0.03, 0.536], [0.078, 0.502], [0.125, 0.52]
+    ]
+  },
+  "about": [
+    { "message": "open to Summer 2027 software and AI internships", "date": "now" },
+    { "message": "writing a survey on catching citations AI makes up", "date": "in progress" },
+    { "message": "learning cloud computing as a YuvaIntern intern", "date": "this winter" },
+    { "message": "shipped git-skim and tool-agent", "date": "Dec 2026" },
+    { "message": "started a B.S. in Computer Science at UMass Amherst", "date": "Sep 2026" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "logo:python" },
+    { "name": "Java", "icon": "logo:java" },
+    { "name": "JavaScript", "icon": "logo:javascript" },
+    { "name": "HTML", "icon": "logo:html" },
+    { "name": "CSS", "icon": "logo:css" },
+    { "name": "NumPy", "icon": "logo:numpy" },
+    { "name": "Pandas", "icon": "logo:pandas" },
+    { "name": "scikit-learn", "icon": "logo:scikit-learn" },
+    { "name": "Three.js", "icon": "logo:threejs" },
+    { "name": "Git", "icon": "logo:git" },
+    { "name": "GitHub", "icon": "logo:github" },
+    { "name": "GitHub Actions", "icon": "logo:github-actions" },
+    { "name": "Linux", "icon": "logo:linux" },
+    { "name": "Vercel", "icon": "logo:vercel" },
+    { "name": "AWS", "icon": "logo:aws" },
+    { "name": "Claude Code", "icon": "claudecode" }
+  ],
+  "projects": [
+    {
+      "name": "Gapcast",
+      "url": "https://gapcast-site.vercel.app",
+      "description": "Forecasts where 11 large US stocks and the S&P 500 will open on Monday, from weekend prices.",
+      "language": "Python",
+      "tags": ["GitHub Actions", "Vercel"]
+    },
+    {
+      "name": "PulseSpec",
+      "url": "https://fifthspan.com/tools",
+      "description": "Compares batteries for AI data centers by replaying the power swings they have to absorb.",
+      "language": "JavaScript",
+      "tags": ["Three.js", "Cloudflare Workers"]
+    },
+    {
+      "name": "git-skim",
+      "url": "https://github.com/pranavappecharla/git-skim",
+      "description": "A git diff that shows only the lines you need to read, and counts every line it skips.",
+      "language": "Go",
+      "tags": ["Git", "CLI"]
+    },
+    {
+      "name": "tool-agent",
+      "url": "https://github.com/pranavappecharla/tool-agent",
+      "description": "A command-line AI agent that picks which tools to call, runs them and answers with the results.",
+      "language": "Python",
+      "tags": ["AI agents", "pytest"]
+    }
+  ],
+  "certifications": [
+    { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services", "icon": "logo:aws" },
+    { "name": "AWS Certified AI Practitioner", "issuer": "Amazon Web Services", "icon": "logo:aws" },
+    { "name": "GitHub Foundations", "issuer": "GitHub", "icon": "logo:github" },
+    { "name": "Google Cybersecurity Professional", "issuer": "Google, Coursera", "icon": "logo:google" },
+    { "name": "Python and AI", "issuer": "IIT Jammu", "icon": "logo:iit-jammu" },
+    { "name": "Operations Job Simulation", "issuer": "Goldman Sachs, Forage", "icon": "logo:goldman-sachs" },
+    { "name": "Anthropic Academy, nine courses", "issuer": "Anthropic", "icon": "anthropic" },
+    { "name": "German A2", "issuer": "Goethe-Institut", "icon": "logo:goethe" }
+  ],
+  "links": [
+    { "name": "Portfolio", "url": "https://pranavappecharla.github.io", "icon": "line:globe" },
+    { "name": "Fifth Span", "url": "https://fifthspan.com", "icon": "line:briefcase" },
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/pranavappecharla", "icon": "line:people" },
+    { "name": "GitHub", "url": "https://github.com/pranavappecharla", "icon": "github" },
+    { "name": "Book a call", "url": "https://calendly.com/pranav-appecharla/30min", "icon": "line:calendar" },
+    { "name": "Email", "url": "", "icon": "line:envelope" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F6F3FC", "border": "#DDD3F0", "text": "#160B2E", "muted": "#685C80",
+      "squares": ["#E6DFF4", "#CDBBF5", "#A284EE", "#6D28D9", "#4A1599"]
+    },
+    "dark": {
+      "card": "#0F0A1A", "border": "#2A1D45", "text": "#F6F3FC", "muted": "#9C8FB5",
+      "squares": ["#1C1332", "#3A1C78", "#5B2BB8", "#7C3AED", "#A98BFF"]
+    }
+  }
+}
