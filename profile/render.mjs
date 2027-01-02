@@ -313,12 +313,12 @@ async function portrait() {
   }
   const upright = await sharp(await readFile(file)).rotate().removeAlpha().toColourspace('srgb').png().toBuffer();
   const { width, height } = await sharp(upright).metadata();
-  const { crop, outline } = config.photo;
+  const { crop, outline, sharpness = 3.2, weights = [0.3, 0.59, 0.11] } = config.photo;
   const side = Math.floor(Math.min(crop.size * width, width - crop.x * width, height - crop.y * height));
   const area = { left: Math.round(crop.x * width), top: Math.round(crop.y * height), width: side, height: side };
   // Local contrast keeps the eyes, nose and mouth readable at this size.
   const tile = Math.max(3, Math.round(width / 5));
-  const evened = await sharp(upright).clahe({ width: tile, height: tile, maxSlope: 2 }).blur(side / GRID / 3).sharpen({ sigma: Math.min(10, side / GRID), m1: 3.2, m2: 3.2, x1: 2, y2: 60, y3: 60 }).png().toBuffer();
+  const evened = await sharp(upright).clahe({ width: tile, height: tile, maxSlope: 2 }).blur(side / GRID / 3).sharpen({ sigma: Math.min(10, side / GRID), m1: sharpness, m2: sharpness, x1: 2, y2: 60, y3: 60 }).png().toBuffer();
   let cut = evened;
   if (outline?.length) {
     const points = outline.map(([x, y]) => `${x * width},${y * height}`).join(' ');
@@ -333,7 +333,8 @@ async function portrait() {
   const px = [];
   for (const i of range(GRID * GRID)) px.push(small[i * 4], small[i * 4 + 1], small[i * 4 + 2]);
   const color = (i) => [px[i * 3], px[i * 3 + 1], px[i * 3 + 2]];
-  const light = (i) => { const [r, g, b] = color(i); return 0.3 * r + 0.59 * g + 0.11 * b; };
+  // How much red, green and blue count towards brightness. More red brings out lips and skin.
+  const light = (i) => color(i).reduce((sum, v, ch) => sum + v * weights[ch], 0);
 
   let background;
   if (outline?.length) {
