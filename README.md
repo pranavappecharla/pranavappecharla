@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="167 commits, 3 PRs, 1 issue, 4 stars, 9 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="171 commits, 4 PRs, 1 issue, 4 stars, 9 repos"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: HTML 44%, JavaScript 25%, Go 14%, CSS 8%, Other 9%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="27 contributions since Jan 1, 2027. Current streak: 1 day. Longest streak: 1 day, Jan 2"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="32 contributions since Jan 1, 2027. Current streak: 1 day. Longest streak: 1 day, Jan 2"></picture>
 </p>
 
 <p align="center">
