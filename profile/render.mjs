@@ -666,13 +666,13 @@ function heading(theme) {
   return card;
 }
 
-function project(theme, item) {
-  const card = new Card(`project-${slug(item.name)}`, HALF, 270, theme, `${item.name}: ${item.description} ${[item.language, ...item.tags].join(', ')}`);
+function project(theme, item, width = HALF) {
+  const card = new Card(`project-${slug(item.name)}`, width, width === FULL ? 232 : 270, theme, `${item.name}: ${item.description} ${[item.language, ...item.tags].join(', ')}`);
   const { c, sq } = card;
   // A small mirrored pattern made from the project's name.
   const rand = random(item.name);
   const step = 15;
-  const left = HALF - PAD - step * 5 + 2;
+  const left = width - PAD - step * 5 + 2;
   for (const r of range(5)) for (const k of range(3)) {
     const level = rand() < 0.55 ? 2 + Math.floor(rand() * 3) : 0;
     for (const col of new Set([k, 4 - k])) {
@@ -681,10 +681,10 @@ function project(theme, item) {
     }
   }
   card.add(card.text(PAD, 68, item.name, { size: fitSize(item.name, 32, 440), weight: 700 }));
-  const lines = wrap(item.description, 20, 455);
+  const lines = wrap(item.description, 20, width - 175);
   if (lines.length > 4) console.warn(`The description of ${item.name} is too long for its card.`);
   card.add(`<g ${card.anim('fade', 0.35)}>${lines.map((l, i) => card.text(PAD, 108 + i * 28, l, { size: 20, fill: c.muted })).join('')}</g>`);
-  const y = 234;
+  const y = card.height - 36;
   card.add(card.square(PAD, y - 14, 15, LANGUAGE_COLORS[item.language] ?? sq[3]), card.text(PAD + 24, y, item.language, { size: 18 }));
   let x = PAD + 24 + textWidth(item.language, 18) + 22;
   item.tags.forEach((tag, i) => {
@@ -786,7 +786,11 @@ sections.push(row(picture(await draw(stats), '49%'), picture(await draw(language
 sections.push(row(picture(await draw(streak), '100%')));
 sections.push(row(picture(await draw(heading), '100%')));
 const projects = [];
-for (const item of config.projects) projects.push(linked(item.url, await draw((t) => project(t, item)), '49%'));
+// With an odd number of projects, the first one gets a full-width card so the rest pair up.
+const [first, ...others] = config.projects;
+const paired = config.projects.length % 2 ? others : config.projects;
+if (paired === others) sections.push(row(linked(first.url, await draw((t) => project(t, first, FULL)), '100%')));
+for (const item of paired) projects.push(linked(item.url, await draw((t) => project(t, item)), '49%'));
 for (let i = 0; i < projects.length; i += 2) sections.push(row(...projects.slice(i, i + 2)));
 if (config.certifications?.length) sections.push(row(picture(await draw(certifications), '100%')));
 const links = [];

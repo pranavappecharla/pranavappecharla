@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, newest first: open to Summer 2027 software and AI internships (now); writing a survey on catching citations AI makes up (in progress); learning cloud computing as a YuvaIntern intern (this winter); shipped git-skim and tool-agent (Dec 2026); started a B.S. in Computer Science at UMass Amherst (Sep 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, newest first: open to Summer 2027 software and AI internships (now); writing a survey on catching citations AI makes up (in progress); learning cloud computing as a YuvaIntern intern (this winter); shipped Unbleed, an undo button for the terminal (Jan 2027); shipped git-skim and tool-agent (Dec 2026); started a B.S. in Computer Science at UMass Amherst (Sep 2026)"></picture>
 </p>
 
 <p align="center">
@@ -23,6 +23,10 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pranavappecharla/unbleed"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-unbleed-dark.svg"><img src="profile/cards/project-unbleed-light.svg" width="100%" alt="Unbleed: An undo button for your terminal. See every file a command changed, then take it all back and keep the edits you made since. Blood, CLI, Linux, macOS"></picture></a>
 </p>
 
 <p align="center">

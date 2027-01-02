@@ -8,23 +8,23 @@
   "contributionsSince": "2027-01-01",
   "photo": {
     "file": "photo.jpg",
-    "crop": { "x": 0.08, "y": 0.03, "size": 0.97 },
-    "sharpness": 1.8,
-    "weights": [0.3, 2, -2.1],
+    "crop": { "x": 0.05, "y": 0.02, "size": 0.93 },
+    "sharpness": 3.2,
+    "weights": [0.7, 0.2, 0.1],
     "outline": [
-      [0.198, 0.429], [0.19, 0.365], [0.194, 0.278], [0.206, 0.206], [0.222, 0.143], [0.262, 0.095], [0.325, 0.067],
-      [0.389, 0.04], [0.444, 0.026], [0.508, 0.033], [0.571, 0.038], [0.635, 0.058], [0.698, 0.07], [0.762, 0.09],
-      [0.825, 0.117], [0.851, 0.167], [0.883, 0.23], [0.902, 0.294], [0.911, 0.381], [0.913, 0.46], [0.894, 0.516],
-      [0.865, 0.571], [0.825, 0.627], [0.778, 0.675], [0.76, 0.706], [0.722, 0.762], [0.675, 0.798], [0.635, 0.81],
-      [0.633, 0.873], [0.683, 0.875], [0.738, 0.889], [0.802, 0.921], [0.967, 0.976], [0.967, 1.127], [-0.111, 1.127],
-      [-0.087, 1.063], [0.008, 1.008], [0.127, 0.968], [0.24, 0.929], [0.222, 0.889], [0.206, 0.825], [0.197, 0.746],
-      [0.19, 0.667], [0.189, 0.603], [0.167, 0.556], [0.159, 0.508], [0.163, 0.46], [0.179, 0.429]
+      [0.086, 0.603], [0.086, 0.263], [0.131, 0.2], [0.186, 0.164], [0.231, 0.114], [0.289, 0.071], [0.339, 0.04],
+      [0.396, 0.043], [0.446, 0.051], [0.496, 0.026], [0.574, 0.043], [0.646, 0.064], [0.717, 0.107], [0.789, 0.15],
+      [0.84, 0.224], [0.87, 0.296], [0.88, 0.389], [0.87, 0.474], [0.849, 0.56], [0.806, 0.617], [0.769, 0.674],
+      [0.75, 0.71], [0.744, 0.774], [0.713, 0.846], [0.67, 0.917], [0.649, 0.926], [0.703, 0.947], [0.76, 0.994],
+      [0.789, 1.057], [0.817, 1.103], [0.817, 1.224], [0.086, 1.224], [0.086, 0.806], [0.146, 0.781], [0.21, 0.77],
+      [0.236, 0.767], [0.217, 0.724], [0.197, 0.667], [0.186, 0.629], [0.146, 0.617]
     ]
   },
   "about": [
     { "message": "open to Summer 2027 software and AI internships", "date": "now" },
     { "message": "writing a survey on catching citations AI makes up", "date": "in progress" },
     { "message": "learning cloud computing as a YuvaIntern intern", "date": "this winter" },
+    { "message": "shipped Unbleed, an undo button for the terminal", "date": "Jan 2027" },
     { "message": "shipped git-skim and tool-agent", "date": "Dec 2026" },
     { "message": "started a B.S. in Computer Science at UMass Amherst", "date": "Sep 2026" }
   ],
@@ -47,6 +47,13 @@
     { "name": "Claude Code", "icon": "claudecode" }
   ],
   "projects": [
+    {
+      "name": "Unbleed",
+      "url": "https://github.com/pranavappecharla/unbleed",
+      "description": "An undo button for your terminal. See every file a command changed, then take it all back and keep the edits you made since.",
+      "language": "Blood",
+      "tags": ["CLI", "Linux", "macOS"]
+    },
     {
       "name": "Gapcast",
       "url": "https://gapcast-site.vercel.app",
